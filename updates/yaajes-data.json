@@ -1,0 +1,9 @@
+{
+  "version": "2.4.1",
+  "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.1.msi",
+  "sha256": "be33484310e6032d37e7eea0ec8f60d3f0ade141dd546963acf1b1ace560014d",
+  "size": 1795584,
+  "released": "2026-12-22",
+  "notes_ar": "واجهة أبسط برموز واضحة، وزر العمال صار في سطر مستقل في الإعدادات. التحديث فوق النسخة الحالية: افتح الملف المنزَّل واتبع الخطوات، وتبقى إعداداتك وسجلّك ومفتاح الترخيص كما هي.",
+  "notes_en": "Simpler screen with clear symbols; Workers now has its own line in Settings. Installs over your current version: open the downloaded file and follow the steps. Your settings, history and licence key stay as they are."
+}
