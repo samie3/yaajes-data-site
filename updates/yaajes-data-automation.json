@@ -1,9 +1,18 @@
 {
-  "version": "2.4.5",
-  "url": "https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.5.exe",
-  "sha256": "63663960f37518946cd205c18614c614977e89210b2bebbdbd5ca7ea85c1f14a",
-  "size": 16108032,
+  "version": "2.4.6",
+  "url": "https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.6.exe",
+  "sha256": "135c60a28d3764d6ebb5be12b54b632264db3efed3b07991b5decc4422a3086d",
+  "size": 16110592,
   "released": "2026-12-23",
-  "notes_ar": "أكثر أماناً وثباتاً: يمنع تشغيلين أو تحديثين في نفس الوقت، ويضيف إزالة البرنامج من إعدادات ويندوز، وترجمة باقي الرسائل إلى العربية. تبقى إعداداتك وترخيصك ونتائجك.",
-  "notes_en": "Safer and more reliable: prevents two runs or two updates at once, adds an uninstall entry in Windows Settings, and translates the remaining messages to Arabic. Your settings, licence and results are kept."
+  "notes_ar": "لوحة تحكم أوضح: زر حفظ واحد لكل الإعدادات، ومفاتيح تشغيل وإيقاف، وتنبيه فوري للأخطاء تحت كل حقل، وزر رئيسي واحد في كل صفحة. تبقى إعداداتك وترخيصك ونتائجك.",
+  "notes_en": "A clearer control panel: one Save for all settings, on/off switches, mistakes explained right under each field, and one main button per page. Your settings, licence and results are kept.",
+  "previous": [
+    {
+      "version": "2.4.5",
+      "url": "https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.5.exe",
+      "sha256": "63663960f37518946cd205c18614c614977e89210b2bebbdbd5ca7ea85c1f14a",
+      "size": 16108032,
+      "released": "2026-12-23"
+    }
+  ]
 }
