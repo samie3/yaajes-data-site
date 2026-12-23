@@ -44,3 +44,9 @@ Updated 2026-12-23 (night) by Hark. The owner is non-technical. Finish work end 
 6. Automation: move the bundled Python from 3.12.6 to 3.12.10 (needs a Windows test).
 7. Data: analyzer naming warnings only (do not rename settings fields); revoke licence keys instead of deleting rows; a proper WiX build on Windows for setup screens.
 8. When GitHub billing is fixed, re-run CI on the latest main of each repo.
+
+## Visual audit, Dec 23 2026
+- Hero shots now show the current Automation 2.4.7 main screen (Arabic on /, English on /en/), as WebP with PNG fallback and 560w/1086w srcset. The old demo video and "watch it work" button were removed because they showed the pre-2.4.4 screen. og-image.jpg now shows the 2.4.4 search screen.
+- Old files no longer referenced, kept for now: assets/media/poster*, demo.*, shot-0*.webp, assets/img/app-en*.webp, assets/style.css (only 404.html uses it).
+- Not yet on the site: a good Yaajes Data 2.4.4 screenshot. The ones in docs/ux-2.4.4 come from a Linux render with placeholder rows and clipped labels ("إعدادات", "أفكار", "سجل", "تصدير" cut off); take a real Windows screenshot with real results, then add it to the Yaajes Data card.
+- A new demo video of 2.4.4 would bring back the "watch it work" button.
