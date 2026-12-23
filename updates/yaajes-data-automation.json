@@ -1,12 +1,19 @@
 {
-  "version": "2.4.6",
-  "url": "https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.6.exe",
-  "sha256": "135c60a28d3764d6ebb5be12b54b632264db3efed3b07991b5decc4422a3086d",
-  "size": 16110592,
+  "version": "2.4.7",
+  "url": "https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.7.exe",
+  "sha256": "f2ec0280d2e427c993cceccbe13da093394d83d835161aed38a00744f2611841",
+  "size": 16122368,
   "released": "2026-12-23",
-  "notes_ar": "لوحة تحكم أوضح: زر حفظ واحد لكل الإعدادات، ومفاتيح تشغيل وإيقاف، وتنبيه فوري للأخطاء تحت كل حقل، وزر رئيسي واحد في كل صفحة. تبقى إعداداتك وترخيصك ونتائجك.",
-  "notes_en": "A clearer control panel: one Save for all settings, on/off switches, mistakes explained right under each field, and one main button per page. Your settings, licence and results are kept.",
+  "notes_ar": "لوحة أبسط بكثير: ثلاث شاشات فقط (الرئيسية والملفات والإعدادات)، وزر «ابدأ» كبير واحد، وكل الأدوات النادرة في «المزيد». تفتح بالعربية أولاً. تبقى إعداداتك وترخيصك ونتائجك.",
+  "notes_en": "A much simpler panel: three screens (Home, Files, Settings), one big Start button, and rarely used tools under More. Opens in Arabic first. Your settings, licence and results are kept.",
   "previous": [
+    {
+      "version": "2.4.6",
+      "url": "https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.6.exe",
+      "sha256": "135c60a28d3764d6ebb5be12b54b632264db3efed3b07991b5decc4422a3086d",
+      "size": 16110592,
+      "released": "2026-12-23"
+    },
     {
       "version": "2.4.5",
       "url": "https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.5.exe",
