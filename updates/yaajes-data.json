@@ -1,12 +1,19 @@
 {
-  "version": "2.4.4",
-  "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.4.msi",
-  "sha256": "8679ab1e0d9dd2adc8324a682cc6d6037af500303088f1f17ccfbbe1797864bc",
-  "size": 1797120,
+  "version": "2.4.5",
+  "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.5.msi",
+  "sha256": "79d5319aa6b08a363ab30e83cf7530f6af1fd78f56c3cb353c1c1f4fa498e275",
+  "size": 1978368,
   "released": "2026-12-23",
-  "notes_ar": "شاشة أبسط: سطر بحث واحد (النشاط والمدينة مع اقتراحات) وزر «ابحث»، وشريط تحت الجدول فيه التقدّم ورموز التصدير والسجل وفتح الملف. الإيميلات والعمال والترخيص والمساعدة صارت في الإعدادات. التحديث فوق النسخة الحالية، وتبقى إعداداتك وسجلّك ومفتاح الترخيص كما هي.",
-  "notes_en": "A simpler screen: one search row (activity and city with suggestions) and a Search button, plus a bar under the table with progress and symbols for export, history and open file. Emails, workers, licence and help are now in Settings. Installs over your current version; your settings, history and licence key stay as they are.",
+  "notes_ar": "أيقونات واضحة في ويندوز 10 و11: البرنامج يحمل خط الأيقونات الخاص به فلا تظهر مربعات فارغة أو كلمات مقطوعة في الأزرار. خط المراعي العربي مرفق مع البرنامج مع بدائل آمنة. التحديث فوق النسخة الحالية، وتبقى إعداداتك وسجلّك ومفتاح الترخيص كما هي.",
+  "notes_en": "Clear icons on Windows 10 and 11: the app now carries its own icon font, so no more empty boxes or cut-off words in the round buttons. The Almarai Arabic font ships with the app, with safe fallbacks. Installs over your current version; your settings, history and licence key stay as they are.",
   "previous": [
+    {
+      "version": "2.4.4",
+      "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.4.msi",
+      "sha256": "8679ab1e0d9dd2adc8324a682cc6d6037af500303088f1f17ccfbbe1797864bc",
+      "size": 1797120,
+      "released": "2026-12-23"
+    },
     {
       "version": "2.4.3",
       "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.3.msi",
