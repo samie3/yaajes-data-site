@@ -1,12 +1,19 @@
 {
-  "version": "2.4.3",
-  "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.3.msi",
-  "sha256": "50f1e744a2d305c92ddf0a3de7329213c90e306c53ce76d5e4eabf2bab137603",
-  "size": 1793024,
+  "version": "2.4.4",
+  "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.4.msi",
+  "sha256": "8679ab1e0d9dd2adc8324a682cc6d6037af500303088f1f17ccfbbe1797864bc",
+  "size": 1797120,
   "released": "2026-12-23",
-  "notes_ar": "تحسين في الشكل: خيار الإيميلات في الشاشة الرئيسية أصبح مفتاح تشغيل وإيقاف مثل الإعدادات. التحديث فوق النسخة الحالية، وتبقى إعداداتك وسجلّك ومفتاح الترخيص كما هي.",
-  "notes_en": "Visual polish: the Emails option on the main screen is now an on/off switch like those in Settings. Installs over your current version; your settings, history and licence key stay as they are.",
+  "notes_ar": "شاشة أبسط: سطر بحث واحد (النشاط والمدينة مع اقتراحات) وزر «ابحث»، وشريط تحت الجدول فيه التقدّم ورموز التصدير والسجل وفتح الملف. الإيميلات والعمال والترخيص والمساعدة صارت في الإعدادات. التحديث فوق النسخة الحالية، وتبقى إعداداتك وسجلّك ومفتاح الترخيص كما هي.",
+  "notes_en": "A simpler screen: one search row (activity and city with suggestions) and a Search button, plus a bar under the table with progress and symbols for export, history and open file. Emails, workers, licence and help are now in Settings. Installs over your current version; your settings, history and licence key stay as they are.",
   "previous": [
+    {
+      "version": "2.4.3",
+      "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.3.msi",
+      "sha256": "50f1e744a2d305c92ddf0a3de7329213c90e306c53ce76d5e4eabf2bab137603",
+      "size": 1793024,
+      "released": "2026-12-23"
+    },
     {
       "version": "2.4.2",
       "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.2.msi",

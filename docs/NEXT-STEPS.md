@@ -1,10 +1,10 @@
 # Yaajes: status and what's next (handoff for any AI)
-Updated 2026-12-23 (evening) by Hark. The owner is non-technical. Finish work end to end without asking him. Confirm with him first only before spending money, changing repo visibility, or deleting data.
+Updated 2026-12-23 (night) by Hark. The owner is non-technical. Finish work end to end without asking him. Confirm with him first only before spending money, changing repo visibility, or deleting data.
 
 ## Live now
 | Product | Version | Repo / tag | Download | Update feed |
 |---|---|---|---|---|
-| Yaajes Data (.NET 4.8 WinForms) | 2.4.3 | samie3/Yajes-Data, v2.4.3 | https://data.yaajes.com/downloads/YaajesDataSetup_2.4.3.msi | https://data.yaajes.com/updates/yaajes-data.json |
+| Yaajes Data (.NET 4.8 WinForms) | 2.4.4 | samie3/Yajes-Data, v2.4.4 (PR #7) | https://data.yaajes.com/downloads/YaajesDataSetup_2.4.4.msi | https://data.yaajes.com/updates/yaajes-data.json |
 | Yaajes Automation (Python) | 2.4.6 | samie3/Yajes-Data-Automation, v2.4.6 (PR #16, merge dc4a651) | https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.6.exe | https://data.yaajes.com/updates/yaajes-data-automation.json |
 | Landing page | - | samie3/yaajes-data-site (GitHub Pages, public) | https://data.yaajes.com (AR) and /en/ (EN) | - |
 
@@ -15,6 +15,11 @@ Updated 2026-12-23 (evening) by Hark. The owner is non-technical. Finish work en
   3. Update the feed's version, url, sha256 and size, and the site's static fallback links/JSON-LD.
   4. Tag the merge commit.
 - Audits: docs/AUDIT.md in Yajes-Data and in Yajes-Data-Automation.
+
+## Done on 2026-12-23 night (Data 2.4.4: radical simplification)
+- Main window: one search row (Activity + City with suggestions, an Ideas symbol, **Search** as the only primary button), the table, and a status bar with progress, count, saved file and symbol actions (Export menu Excel/CSV/JSON, History, Open file, Open folder). Emails, workers, licence and help live in Settings. Settings: two columns, four sections, switches, Help as one menu, Licence row. Nothing removed; inventory and decisions in `docs/UX-SIMPLIFY.md`.
+- Linux: build 0 errors / 0 warnings; self-test under Mono 138/12 before and after (same RSACng-only failures); headless layout check of every form at 1093x582, 1280x688, 1366x728, 1040x720 in AR and EN: 0 overlaps, 0 clipped controls. Not tested on Windows.
+- Site: 2.4.4 MSI in `downloads/`, feed and static fallback point to 2.4.4 (older MSIs kept).
 
 ## Done on 2026-12-23 evening (premium UX pass)
 - Automation 2.4.6: one Save for all of Settings with an unsaved marker, rounded on/off switches for every yes/no setting, inline validation, exactly one primary action per section, setup checklist folded into the step cards, tooltips on icon-only buttons, focus rings. Linux: release 63/63, tools 24/24, sweep 68/68, UI smoke 184/184, flows 64/64 (EN+AR, desktop+phone, 0 console errors), axe 0 violations. Evidence: `automation-2.4/evidence/ux/2.4.6/`.
@@ -31,8 +36,8 @@ Updated 2026-12-23 (evening) by Hark. The owner is non-technical. Finish work en
 ## Next steps, in order
 1. Real Windows PC test (the owner does this). For each product: fresh install, upgrade over the previous version, the one-click update and an uninstall.
    - Automation 2.4.6: Settings -> change workers and a Telegram option -> one Save keeps both after reopening; switches and tooltips in WebView2/Edge at 100/125/150%; Start double-click (one controller only); Update now refused during a run; Installed apps entry; CPU/RAM meters; backup/restore.
-   - Data 2.4.3: the Emails switch on the main screen (click, Space key, Arabic layout), licence activation, Gregorian dates on an ar-SA PC, layout at 125%/150%, a live Maps search.
-2. Data: regenerate `manual/YaajesData-Manual-AR.pdf` and `-EN.pdf` from `src/Assets/Manual.html` (they still say 2.4.2).
+   - Data 2.4.4: the new search row (activity + city, autocomplete lists, Ideas menu, Enter), "restaurants, cafes" + "Riyadh" runs 2 searches, the status bar (progress line, Export menu, History, open file/folder), Settings in two columns (emails switch, Help menu, Licence row) in Arabic and English at 100/125/150%, the 4-stop tour, upgrade over 2.4.3 keeps settings, licence activation, a live Maps search. Then run `tests/ui/main_window_test.py` (updated for the new automation ids).
+2. Data: regenerate `manual/YaajesData-Manual-AR.pdf` and `-EN.pdf` from `src/Assets/Manual.html` (they still say 2.4.2 and show the old screen; the in-app manual is current).
 3. Code-signing certificate (owner's decision, paid) to remove SmartScreen warnings.
 4. Site: privacy/terms page (needs legal review); real security headers need a host other than GitHub Pages.
 5. Salla store: the Yaajes Data product shows "out of stock" (owner).
