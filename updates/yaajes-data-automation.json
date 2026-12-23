@@ -1,9 +1,9 @@
 {
-  "version": "2.4.4",
-  "url": "https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.4.exe",
-  "sha256": "31b4c4318cc99d3d7e21f85f66a9c1d25946cf5d77b4677e0c5b10bb5e4ca777",
+  "version": "2.4.5",
+  "url": "https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.5.exe",
+  "sha256": "63663960f37518946cd205c18614c614977e89210b2bebbdbd5ca7ea85c1f14a",
   "size": 16108032,
   "released": "2026-12-23",
-  "notes_ar": "أخف وأبسط: ملف الإعداد حوالي 16 ميجابايت بدلاً من 29، ولوحة تحكم أنظف بكلمات أقل، والعربية من اليمين إلى اليسار بالكامل والإنجليزية من اليسار إلى اليمين بالكامل. تبقى إعداداتك وترخيصك ونتائجك.",
-  "notes_en": "Lighter and simpler: the setup is about 16 MB instead of 29 MB, a cleaner control panel with fewer words, Arabic fully right-to-left and English fully left-to-right. Your settings, licence and results are kept."
+  "notes_ar": "أكثر أماناً وثباتاً: يمنع تشغيلين أو تحديثين في نفس الوقت، ويضيف إزالة البرنامج من إعدادات ويندوز، وترجمة باقي الرسائل إلى العربية. تبقى إعداداتك وترخيصك ونتائجك.",
+  "notes_en": "Safer and more reliable: prevents two runs or two updates at once, adds an uninstall entry in Windows Settings, and translates the remaining messages to Arabic. Your settings, licence and results are kept."
 }
