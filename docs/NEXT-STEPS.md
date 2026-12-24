@@ -68,3 +68,18 @@ Left:
 - Headless render at 1440/390 (AR/EN, home + automation): done 2026-12-24, see the section at the top.
 - Done later the same day: docs/MAC-PORT.md in samie3/Yajes-Data (commit 37277f5), linked from its docs/NEXT-STEPS.md.
 - The "hundreds of customers" hero wording depends on how many results Google Maps returns for a search; soften if the owner prefers.
+
+## Sales page upgrade (2026-12-24 evening, Hark)
+Live on https://data.yaajes.com (AR) and /en/ (EN). Built by `work/site-sales/patch.py` in the Hark project (applied to the HTML on main; idempotent).
+- Free trial message for Data 2.4.6: secondary CTA now «جرّبه مجانًا: 50 نتيجة» / "Try free: 50 results"; a line under the hero CTAs; FAQ "try before buying" answer rewritten. The download href/version/size strings were left alone for the release agent.
+- `#demo` section: a looping HTML/CSS/JS search demo (type «مطاعم» + «جدة», press بحث, rows appear, export to Excel, saved toast; about 18 s). Pure DOM, no image, so no LCP cost. Starts only when scrolled into view, pauses off-screen, play/pause button, does not autoplay under prefers-reduced-motion (static full table is the poster).
+- Sample Excel: /downloads/yaajes-data-sample.xlsx (AR) and /downloads/yaajes-data-sample-en.xlsx (EN). Same 15 columns, in the same order, as ExcelExport.cs in Yajes-Data (#, اسم النشاط, رقم الجوال, واتساب, عدد التقييمات, التقييم, التصنيف, العنوان, الموقع الإلكتروني, البريد الإلكتروني, رابط خرائط جوجل, خط العرض, خط الطول, المنطقة, المدينة). 15 made-up Jeddah restaurants with masked phones (05X XXX 1234), plus a «عينة توضيحية» note row above the header. No real numbers.
+- Proof placeholders: testimonials and a guarantee badge are in the page but hidden (`data-proof="off"`). Each one has an `<!-- OWNER: ... -->` comment. To show one, put in real content and set `data-proof="on"`. Never invent reviews or a guarantee.
+- Mobile (≤720px): a sticky compact buy bar (price, trial note, Buy). It hides while the hero or final CTAs are on screen.
+- Performance: preload for the hero WebP LCP image (imagesrcset); fonts preload unchanged (only the two used subsets). Contrast fixed in the demo.
+- Lighthouse (local copy of the same files, Lighthouse 12): mobile AR 99/100/100/100, EN 100/100/100/100; desktop AR and EN 100/100/100/100. CLS 0. No console errors or 404s, and no horizontal overflow at 1440, 1024, 768 or 390 px.
+
+### Left for the owner / next run
+- Owner: real testimonials and a guarantee decision (then flip the data-proof flags).
+- The hero screenshot (data-ar-245 / data-en-245) shows an empty "no results" app screen. Swap it for a 2.4.6 screenshot with results filled in (keep 1366x560, WebP 683w + 1366w, same filenames or update the preload).
+- After 2.4.6 ships, check that the trial copy matches the app exactly (50 results, Excel export, no key).
