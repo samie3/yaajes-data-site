@@ -1,12 +1,12 @@
 # Yaajes: status and what's next (handoff for any AI)
-Updated 2026-12-23 (night) by Hark. The owner is non-technical. Finish work end to end without asking him. Confirm with him first only before spending money, changing repo visibility, or deleting data.
+Updated 2026-12-24 by Hark. The owner is non-technical. Finish work end to end without asking him. Confirm with him first only before spending money, changing repo visibility, or deleting data.
 
 ## Live now
 | Product | Version | Repo / tag | Download | Update feed |
 |---|---|---|---|---|
-| Yaajes Data (.NET 4.8 WinForms) | 2.4.4 | samie3/Yajes-Data, v2.4.4 (PR #7) | https://data.yaajes.com/downloads/YaajesDataSetup_2.4.4.msi | https://data.yaajes.com/updates/yaajes-data.json |
-| Yaajes Automation (Python) | 2.4.6 | samie3/Yajes-Data-Automation, v2.4.6 (PR #16, merge dc4a651) | https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.6.exe | https://data.yaajes.com/updates/yaajes-data-automation.json |
-| Landing page | - | samie3/yaajes-data-site (GitHub Pages, public) | https://data.yaajes.com (AR) and /en/ (EN) | - |
+| Yaajes Data (.NET 4.8 WinForms) | 2.4.5 | samie3/Yajes-Data, v2.4.5 | https://data.yaajes.com/downloads/YaajesDataSetup_2.4.5.msi | https://data.yaajes.com/updates/yaajes-data.json |
+| Yaajes Automation (Python) | 2.4.8 | samie3/Yajes-Data-Automation, v2.4.8 (PR #18, merge 757ad5d) | https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.8.exe | https://data.yaajes.com/updates/yaajes-data-automation.json |
+| Sales pages | - | samie3/yaajes-data-site (GitHub Pages, public) | https://data.yaajes.com (AR) and /en/ sell Yaajes Data only; Automation lives at /automation/ and /en/automation/ | - |
 
 - Updates: each app reads its feed and installs with one click. The site's download buttons also read the feeds. Older installers stay in `downloads/`.
 - Releasing:
@@ -15,6 +15,13 @@ Updated 2026-12-23 (night) by Hark. The owner is non-technical. Finish work end 
   3. Update the feed's version, url, sha256 and size, and the site's static fallback links/JSON-LD.
   4. Tag the merge commit.
 - Audits: docs/AUDIT.md in Yajes-Data and in Yajes-Data-Automation.
+
+## Done on 2026-12-24 (visual check of the sales pages + Automation 2.4.8)
+- First real render of /, /en/, /automation/, /en/automation/ at 1440 and 390 px (Playwright Chromium; `playwright install-deps` fixed the missing libs). 0 console errors, 0 failed requests, no sideways scroll.
+- Fixed: the home hero showed og-image.jpg (an Arabic social card with a tiny unreadable app shot, also on the English page) -> now a real Yaajes Data 2.4.5 screenshot per language (`assets/img/data-{ar,en}-245*`, rendered on Linux, empty "no results yet" state, nothing invented). og-image.jpg stays as the social card (it shows no fake data). "3 steps" left step 3 alone on a second row -> 3 columns on desktop. On phones the Chrome/Windows warning chips had a dangling arrow -> stacked with a down arrow.
+- Copy: the hero said "Hundreds of real customers..." (a number we cannot back) -> "Real customers with phone numbers, in minutes". No testimonials, guarantee or countdown on any page.
+- Automation 2.4.8 published: `downloads/YaajesAutomationSetup_2.4.8.exe` (SHA-256 3ad75c626eed996de0b973eb1875daf255d824236e6cb77e88438163e3428495, 16,224,256 bytes), feed and /automation/ fallbacks + JSON-LD point to 2.4.8, hero shot is the 2.4.8 panel at 2x. Older installers kept.
+- Still for the owner: a real testimonial or guarantee only if he gives one; privacy/terms page (legal review).
 
 ## Done on 2026-12-23 night (Data 2.4.4: radical simplification)
 - Main window: one search row (Activity + City with suggestions, an Ideas symbol, **Search** as the only primary button), the table, and a status bar with progress, count, saved file and symbol actions (Export menu Excel/CSV/JSON, History, Open file, Open folder). Emails, workers, licence and help live in Settings. Settings: two columns, four sections, switches, Help as one menu, Licence row. Nothing removed; inventory and decisions in `docs/UX-SIMPLIFY.md`.
@@ -58,6 +65,6 @@ Done:
 - Sitemap lists the 2 new pages. Font, CSP, 404 unchanged. Static check: no missing local refs, balanced HTML, no duplicate ids.
 - `<!-- OWNER: add guarantee / testimonials -->` placeholder in the value stack: add only real testimonials and a guarantee once the refund policy passes legal review.
 Left:
-- Headless render at 1440/390 (AR/EN, home + automation) was NOT done: the sandbox Chromium lacked system libs (libatk, libXcomposite, libXdamage, libatspi) and no root to install them. Render and fix visual flaws in the next session (`work/site-sales/shoot.py`).
+- Headless render at 1440/390 (AR/EN, home + automation): done 2026-12-24, see the section at the top.
 - Done later the same day: docs/MAC-PORT.md in samie3/Yajes-Data (commit 37277f5), linked from its docs/NEXT-STEPS.md.
 - The "hundreds of customers" hero wording depends on how many results Google Maps returns for a search; soften if the owner prefers.

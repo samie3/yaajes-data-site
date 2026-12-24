@@ -1,12 +1,19 @@
 {
-  "version": "2.4.7",
-  "url": "https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.7.exe",
-  "sha256": "f2ec0280d2e427c993cceccbe13da093394d83d835161aed38a00744f2611841",
-  "size": 16122368,
-  "released": "2026-12-23",
-  "notes_ar": "لوحة أبسط بكثير: ثلاث شاشات فقط (الرئيسية والملفات والإعدادات)، وزر «ابدأ» كبير واحد، وكل الأدوات النادرة في «المزيد». تفتح بالعربية أولاً. تبقى إعداداتك وترخيصك ونتائجك.",
-  "notes_en": "A much simpler panel: three screens (Home, Files, Settings), one big Start button, and rarely used tools under More. Opens in Arabic first. Your settings, licence and results are kept.",
+  "version": "2.4.8",
+  "url": "https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.8.exe",
+  "sha256": "3ad75c626eed996de0b973eb1875daf255d824236e6cb77e88438163e3428495",
+  "size": 16224256,
+  "released": "2026-12-24",
+  "notes_ar": "خط المراعي (Almarai) مدمج داخل البرنامج للعربية والإنجليزية، وأيقونات مرسومة لا تظهر مربعات، وإصلاح مربع صغير في أعلى الشاشة. تبقى إعداداتك وترخيصك ونتائجك.",
+  "notes_en": "The Almarai font now ships inside the app for Arabic and English, icons are drawn so they never show as boxes, and a small box in the top corner is gone. Your settings, licence and results are kept.",
   "previous": [
+    {
+      "version": "2.4.7",
+      "url": "https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.7.exe",
+      "sha256": "f2ec0280d2e427c993cceccbe13da093394d83d835161aed38a00744f2611841",
+      "size": 16122368,
+      "released": "2026-12-23"
+    },
     {
       "version": "2.4.6",
       "url": "https://data.yaajes.com/downloads/YaajesAutomationSetup_2.4.6.exe",
