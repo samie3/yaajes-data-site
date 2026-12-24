@@ -1,12 +1,19 @@
 {
-  "version": "2.4.6",
-  "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.6.msi",
-  "sha256": "df061d4530ecc0c5956aa2c8ff21105b4e77e8fe729295a22d34517c9292414d",
-  "size": 1985536,
-  "released": "2026-12-24",
-  "notes_ar": "جرّب قبل الشراء: بدون مفتاح يمكنك البحث والتصدير إلى Excel حتى 50 نتيجة مجانية على جهازك، مع ملاحظة صغيرة في شريط الحالة بعدد النتائج المتبقية. لديك ترخيص؟ لا شيء يتغير، وتبقى إعداداتك وسجلّك ومفتاحك كما هي.",
-  "notes_en": "Try before you buy: without a key you can search and export to Excel for 50 free results on your PC, with a small note in the status bar showing what is left. Already licensed? Nothing changes; your settings, history and key stay as they are.",
+  "version": "2.4.7",
+  "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.7.msi",
+  "sha256": "4f257a20b5b385a8fa65badea679c55e045b836db277686800694c7aa9343b8c",
+  "size": 1993728,
+  "released": "2026-12-25",
+  "notes_ar": "نص أوضح على الشاشات عالية الدقة (125% و150%)، وشرح لكل خيار في الإعدادات عند الوقوف على علامة ⓘ، وقوائم بتصميم جديد. ومن هذا الإصدار تتثبّت التحديثات بضغطة واحدة، والتجربة المجانية صارت 100 نتيجة لكل جهاز. إعداداتك وسجلّك ومفتاحك تبقى كما هي.",
+  "notes_en": "Sharper text on high-DPI screens (125% and 150%), a short explanation for every setting behind its ⓘ, and restyled menus. From this version updates install with one click, and the free trial is 100 results per PC. Your settings, history and key stay as they are.",
   "previous": [
+    {
+      "version": "2.4.6",
+      "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.6.msi",
+      "sha256": "df061d4530ecc0c5956aa2c8ff21105b4e77e8fe729295a22d34517c9292414d",
+      "size": 1985536,
+      "released": "2026-12-24"
+    },
     {
       "version": "2.4.5",
       "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.5.msi",
