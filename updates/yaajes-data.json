@@ -1,12 +1,19 @@
 {
-  "version": "2.4.5",
-  "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.5.msi",
-  "sha256": "08a1a4a69aafdc0c2b2b9ceb592068ae6e21cf46542ca0467fa44653effeccaa",
-  "size": 1979392,
-  "released": "2026-12-23",
-  "notes_ar": "أيقونات واضحة في ويندوز 10 و11: البرنامج يحمل خط الأيقونات الخاص به فلا تظهر مربعات فارغة أو كلمات مقطوعة في الأزرار. خط المراعي العربي مرفق مع البرنامج مع بدائل آمنة. التحديث فوق النسخة الحالية، وتبقى إعداداتك وسجلّك ومفتاح الترخيص كما هي.",
-  "notes_en": "Clear icons on Windows 10 and 11: the app now carries its own icon font, so no more empty boxes or cut-off words in the round buttons. The Almarai Arabic font ships with the app, with safe fallbacks. Installs over your current version; your settings, history and licence key stay as they are.",
+  "version": "2.4.6",
+  "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.6.msi",
+  "sha256": "df061d4530ecc0c5956aa2c8ff21105b4e77e8fe729295a22d34517c9292414d",
+  "size": 1985536,
+  "released": "2026-12-24",
+  "notes_ar": "جرّب قبل الشراء: بدون مفتاح يمكنك البحث والتصدير إلى Excel حتى 50 نتيجة مجانية على جهازك، مع ملاحظة صغيرة في شريط الحالة بعدد النتائج المتبقية. لديك ترخيص؟ لا شيء يتغير، وتبقى إعداداتك وسجلّك ومفتاحك كما هي.",
+  "notes_en": "Try before you buy: without a key you can search and export to Excel for 50 free results on your PC, with a small note in the status bar showing what is left. Already licensed? Nothing changes; your settings, history and key stay as they are.",
   "previous": [
+    {
+      "version": "2.4.5",
+      "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.5.msi",
+      "sha256": "08a1a4a69aafdc0c2b2b9ceb592068ae6e21cf46542ca0467fa44653effeccaa",
+      "size": 1979392,
+      "released": "2026-12-23"
+    },
     {
       "version": "2.4.4",
       "url": "https://data.yaajes.com/downloads/YaajesDataSetup_2.4.4.msi",
