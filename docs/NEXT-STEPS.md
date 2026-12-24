@@ -59,5 +59,5 @@ Done:
 - `<!-- OWNER: add guarantee / testimonials -->` placeholder in the value stack: add only real testimonials and a guarantee once the refund policy passes legal review.
 Left:
 - Headless render at 1440/390 (AR/EN, home + automation) was NOT done: the sandbox Chromium lacked system libs (libatk, libXcomposite, libXdamage, libatspi) and no root to install them. Render and fix visual flaws in the next session (`work/site-sales/shoot.py`).
-- docs/MAC-PORT.md in samie3/Yajes-Data (Avalonia/.NET 8 port plan) not written yet: stopped at the daily usage limit.
+- Done later the same day: docs/MAC-PORT.md in samie3/Yajes-Data (commit 37277f5), linked from its docs/NEXT-STEPS.md.
 - The "hundreds of customers" hero wording depends on how many results Google Maps returns for a search; soften if the owner prefers.
