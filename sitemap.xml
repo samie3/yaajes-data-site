@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://data.yaajes.com/</loc><lastmod>2026-12-23</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://data.yaajes.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://data.yaajes.com/en/"/></url>
-  <url><loc>https://data.yaajes.com/en/</loc><lastmod>2026-12-23</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://data.yaajes.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://data.yaajes.com/en/"/></url>
+  <url><loc>https://data.yaajes.com/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://data.yaajes.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://data.yaajes.com/en/"/></url>
+  <url><loc>https://data.yaajes.com/en/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://data.yaajes.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://data.yaajes.com/en/"/></url>
+  <url><loc>https://data.yaajes.com/automation/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://data.yaajes.com/automation/"/><xhtml:link rel="alternate" hreflang="en" href="https://data.yaajes.com/en/automation/"/></url>
+  <url><loc>https://data.yaajes.com/en/automation/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="ar" href="https://data.yaajes.com/automation/"/><xhtml:link rel="alternate" hreflang="en" href="https://data.yaajes.com/en/automation/"/></url>
 </urlset>

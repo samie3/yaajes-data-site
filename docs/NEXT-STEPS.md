@@ -50,3 +50,14 @@ Updated 2026-12-23 (night) by Hark. The owner is non-technical. Finish work end 
 - Old files no longer referenced, kept for now: assets/media/poster*, demo.*, shot-0*.webp, assets/img/app-en*.webp, assets/style.css (only 404.html uses it).
 - Not yet on the site: a good Yaajes Data 2.4.4 screenshot. The ones in docs/ux-2.4.4 come from a Linux render with placeholder rows and clipped labels ("إعدادات", "أفكار", "سجل", "تصدير" cut off); take a real Windows screenshot with real results, then add it to the Yaajes Data card.
 - A new demo video of 2.4.4 would bring back the "watch it work" button.
+
+## 2026-12-24 — Sales landing page for Yaajes Data
+Done:
+- Home (/ and /en/) now sells Yaajes Data only, in a benefit-led "Grand Slam Offer" structure: hero (dream outcome, Buy on Salla `https://yaajes.com/payment/p643925690` + free download), pain, before/after, 3 steps, who it's for, value stack, price anchoring (SAR 194 one time), objection FAQ, final CTA. Hero image = og-image.jpg (no placeholder-row screenshots).
+- All Automation content moved to /automation/ and /en/automation/ (download buttons still read the update feed); home links to it only from the footer. Automation removed from home JSON-LD.
+- Sitemap lists the 2 new pages. Font, CSP, 404 unchanged. Static check: no missing local refs, balanced HTML, no duplicate ids.
+- `<!-- OWNER: add guarantee / testimonials -->` placeholder in the value stack: add only real testimonials and a guarantee once the refund policy passes legal review.
+Left:
+- Headless render at 1440/390 (AR/EN, home + automation) was NOT done: the sandbox Chromium lacked system libs (libatk, libXcomposite, libXdamage, libatspi) and no root to install them. Render and fix visual flaws in the next session (`work/site-sales/shoot.py`).
+- docs/MAC-PORT.md in samie3/Yajes-Data (Avalonia/.NET 8 port plan) not written yet: stopped at the daily usage limit.
+- The "hundreds of customers" hero wording depends on how many results Google Maps returns for a search; soften if the owner prefers.
